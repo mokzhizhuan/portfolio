@@ -1,19 +1,14 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.a4f8e0cf.css",
-    "main.js": "/portfolio/static/js/main.f1816419.js",
-    "static/js/488.93745ceb.chunk.js": "/portfolio/static/js/488.93745ceb.chunk.js",
+    "main.css": "/portfolio/static/css/main.87df014b.css",
+    "main.js": "/portfolio/static/js/main.b4086b02.js",
+    "static/js/685.3dab3422.chunk.js": "/portfolio/static/js/685.3dab3422.chunk.js",
     "static/media/148350266_p0_master1200.jpg": "/portfolio/static/media/148350266_p0_master1200.3d78fe9b6d16e1e5e59a.jpg",
     "static/media/MokZhiZhuan(SoftwareDeveloper).pdf": "/portfolio/static/media/MokZhiZhuan(SoftwareDeveloper).cf90faf44575e5345006.pdf",
-    "static/media/whatsapp.256x256.png": "/portfolio/static/media/whatsapp.256x256.1b0ea41376cfc2186b32.png",
-    "static/media/666162.png": "/portfolio/static/media/666162.5dd953abcbb1a03ba6a8.png",
-    "index.html": "/portfolio/index.html",
-    "main.a4f8e0cf.css.map": "/portfolio/static/css/main.a4f8e0cf.css.map",
-    "main.f1816419.js.map": "/portfolio/static/js/main.f1816419.js.map",
-    "488.93745ceb.chunk.js.map": "/portfolio/static/js/488.93745ceb.chunk.js.map"
+    "index.html": "/portfolio/index.html"
   },
   "entrypoints": [
-    "static/css/main.a4f8e0cf.css",
-    "static/js/main.f1816419.js"
+    "static/css/main.87df014b.css",
+    "static/js/main.b4086b02.js"
   ]
 }
