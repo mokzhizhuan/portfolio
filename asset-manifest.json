@@ -1,14 +1,14 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.87df014b.css",
-    "main.js": "/portfolio/static/js/main.b4086b02.js",
+    "main.css": "/portfolio/static/css/main.c9ce60be.css",
+    "main.js": "/portfolio/static/js/main.25900ad2.js",
     "static/js/685.3dab3422.chunk.js": "/portfolio/static/js/685.3dab3422.chunk.js",
     "static/media/148350266_p0_master1200.jpg": "/portfolio/static/media/148350266_p0_master1200.3d78fe9b6d16e1e5e59a.jpg",
     "static/media/MokZhiZhuan(SoftwareDeveloper).pdf": "/portfolio/static/media/MokZhiZhuan(SoftwareDeveloper).cf90faf44575e5345006.pdf",
     "index.html": "/portfolio/index.html"
   },
   "entrypoints": [
-    "static/css/main.87df014b.css",
-    "static/js/main.b4086b02.js"
+    "static/css/main.c9ce60be.css",
+    "static/js/main.25900ad2.js"
   ]
 }
