@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/portfolio/static/css/main.c9ce60be.css",
-    "main.js": "/portfolio/static/js/main.86352e36.js",
+    "main.js": "/portfolio/static/js/main.a2cfbdba.js",
     "static/js/685.3dab3422.chunk.js": "/portfolio/static/js/685.3dab3422.chunk.js",
     "static/media/Silver.Wolf.1024.4730880.webp": "/portfolio/static/media/Silver.Wolf.1024.4730880.92a4b6e22eb9aef482fb.webp",
     "static/media/MokZhiZhuan(SoftwareDeveloper).pdf": "/portfolio/static/media/MokZhiZhuan(SoftwareDeveloper).cf90faf44575e5345006.pdf",
@@ -9,6 +9,6 @@
   },
   "entrypoints": [
     "static/css/main.c9ce60be.css",
-    "static/js/main.86352e36.js"
+    "static/js/main.a2cfbdba.js"
   ]
 }
