@@ -12,18 +12,20 @@ const groups = [
     ['FastAPI / Spring Boot', 'Service development and integrations'],
     ['REST APIs / SSE / MQTT', 'System integration, streaming responses and real-time messaging']
   ] },
-  { name: 'AI & LLM integration', Icon: FaBrain, items: [
-    ['Ollama / OpenAI integration', 'Local model execution and optional cloud model integration'],
-    ['LangChain / LlamaIndex', 'Retrieval pipelines, model adapters and knowledge-base applications'],
-    ['RAG engineering', 'Document ingestion, chunking, embeddings, context grounding and citations']
+  { name: 'AI application frameworks', Icon: FaBrain, items: [
+    ['LangChain', 'LLM integration, retrieval pipelines and chain composition'],
+    ['LangGraph', 'Stateful agent orchestration, graph execution and checkpointing'],
+    ['LlamaIndex', 'Document indexing, retrieval and knowledge-base applications'],
+    ['Langflow', 'Visual AI workflow design and flow execution']
   ] },
-  { name: 'Retrieval & data', Icon: FaDatabase, items: [
+  { name: 'RAG & data engineering', Icon: FaDatabase, items: [
+    ['RAG engineering', 'Document ingestion, chunking, embeddings, context grounding and citations'],
     ['PostgreSQL / pgvector', 'Vector storage, similarity retrieval and relational data'],
     ['Hybrid search / reranking', 'Keyword and vector retrieval, result fusion and relevance refinement'],
     ['SQLite / SQL', 'Application data, historical records and queries']
   ] },
-  { name: 'Agents & workflows', Icon: FaProjectDiagram, items: [
-    ['LangGraph / Langflow', 'Graph-based orchestration and controlled workflow execution'],
+  { name: 'LLM integration & agent workflows', Icon: FaProjectDiagram, items: [
+    ['Ollama / OpenAI integration', 'Local model execution and optional cloud model integration'],
     ['State / checkpointing', 'Persistent workflow state and resumable execution'],
     ['Tool calling / MCP / approvals', 'Bounded agent tools and human approval workflows']
   ] },
