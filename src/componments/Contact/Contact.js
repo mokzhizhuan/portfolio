@@ -1,78 +1,47 @@
-import React, { useRef } from 'react';
-import mail from '../../assets/666162.png'
-import whatsapp from '../../assets/whatsapp.256x256.png'
-import location from '../../assets/location.png'
-import facebook from '../../assets/facebook-icon.png'
-import github from '../../assets/github.png'
-import linkedln from '../../assets/linkedin.png'
+import React, { useRef, useState } from 'react';
+import { FaEnvelope, FaWhatsapp, FaMapMarkerAlt, FaGithub, FaLinkedin, FaFacebook } from 'react-icons/fa';
 import emailjs from '@emailjs/browser';
-import './Contact.css'
 
 const Contact = () => {
-  const form = useRef();
-
-  const sendEmail = (e) => {
-    e.preventDefault();
-
-    emailjs.sendForm('service_pb57iws', 'template_8ne3kda', form.current, 'Nowiumqs2lFvbpHY-')
-      .then((result) => {
-          console.log(result.text);
-          alert("You have submitted your message.");
-          document.getElementById("name").value= " ";
-          document.getElementById("email").value= " ";
-          document.getElementById("msg").value= " ";
-
-      }, (error) => {
-          console.log(error.text);
-      });
+  const form = useRef(null);
+  const [status, setStatus] = useState('idle');
+  const sendEmail = async (event) => {
+    event.preventDefault();
+    if (status === 'sending') return;
+    setStatus('sending');
+    try {
+      await emailjs.sendForm('service_pb57iws', 'template_8ne3kda', form.current, 'Nowiumqs2lFvbpHY-');
+      form.current.reset();
+      setStatus('success');
+    } catch {
+      setStatus('error');
+    }
   };
+
   return (
-    <section id="contact">
-      <div className="myContacts">
-        <span className="ContactTitle">Contact Info:</span>
-        <div className="ContactTextBar">
-        <img src={mail} alt="" className="ContactImg"/>
-            <p className="ContactText">gamerdark@outlook.com</p>
+    <section id="contact" className="section shell">
+      <div className="section-heading"><h2>Get in touch</h2><p>For professional opportunities, collaborations, or technical discussions.</p></div>
+      <div className="contact-grid">
+        <div className="panel contact-details">
+          <h3>Contact information</h3>
+          <a href="mailto:gamerdark@outlook.com"><FaEnvelope aria-hidden="true" /><span>gamerdark@outlook.com</span></a>
+          <a href="https://wa.me/6593655121" target="_blank" rel="noreferrer"><FaWhatsapp aria-hidden="true" /><span>WhatsApp · +65 9365 5121</span></a>
+          <p><FaMapMarkerAlt aria-hidden="true" /><span>Singapore</span></p>
+          <h3 className="social-heading">Find me online</h3>
+          <a href="https://github.com/mokzhizhuan" target="_blank" rel="noreferrer"><FaGithub aria-hidden="true" /> GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/mok-zhi-zhuan-a490b2163/" target="_blank" rel="noreferrer"><FaLinkedin aria-hidden="true" /> LinkedIn ↗</a>
+          <a href="https://www.facebook.com/neowolfyuri/" target="_blank" rel="noreferrer"><FaFacebook aria-hidden="true" /> Facebook ↗</a>
         </div>
-        <div className="ContactTextBar">
-        <img src={whatsapp} alt="" className="ContactImg"/>
-            <a className="ContactText" href="https://api.whatsapp.com/send?phone=93655121"
-            target='_blank' rel="noreferrer">+6593655121</a>
-        </div>
-        <div className="ContactTextBar">
-        <img src={location} alt="" className="ContactImg"/>
-            <p className="ContactText">Bukit Gombak, singapore</p>
-        </div>
-        <span className="SocialMedia">Social Media:</span>
-        <div className="ContactTextBar">
-        <img src={facebook} alt="" className="ContactImg"/>
-        <a className="ContactText" href="https://www.facebook.com/neowolfyuri/"
-            target='_blank' rel="noreferrer">www.facebook.com/<br/>neowolfyuri/</a>
-        </div>
-        <div className="ContactTextBar">
-        <img src={github} alt="" className="ContactImg"/>
-        <a className="ContactText" href="https://github.com/mokzhizhuan"
-            target='_blank' rel="noreferrer">github.com/mokzhizhuan/</a>
-        </div>
-        <div className="ContactTextBar">
-        <img src={linkedln} alt="" className="ContactImg"/>
-        <a className="ContactText" href="https://www.linkedin.com/in/mok-zhi-zhuan-a490b2163/"
-            target='_blank' rel="noreferrer">sg.linkedin.com/in/mok-zhi-zhuan-a490b2163</a>
-        </div>
-        <div className="contactPage">
-        <h1 className="contactPageTitle">Contact Me</h1>
-        <span className="contactDesc">Please fill out the form below for any further discussion</span>
-        <form className="contactForm" ref={form} onSubmit={sendEmail}>
-            <input type="text" className="name" placeholder="Your Name" name='your_name' id="name" required/>
-            <input type="email" className="email" placeholder="Your Email" name='your_email' id="email" required/>
-            <textarea name="message" className="msg"  rows="5" placeholder="Your Message" id="msg" required></textarea>
-            <br/>
-            <button type="submit" value="Send" placeholder="Submit" className="submitBtn">Submit</button>
+        <form className="panel contact-form" ref={form} onSubmit={sendEmail}>
+          <h3>Send a message</h3>
+          <label htmlFor="name">Name</label><input id="name" name="your_name" type="text" autoComplete="name" required maxLength={120} placeholder="Your name" />
+          <label htmlFor="email">Email</label><input id="email" name="your_email" type="email" autoComplete="email" required maxLength={254} placeholder="you@example.com" />
+          <label htmlFor="msg">Message</label><textarea id="msg" name="message" rows={5} required maxLength={4000} placeholder="How can I help?" />
+          <button type="submit" className="button primary" disabled={status === 'sending'}>{status === 'sending' ? 'Sending…' : 'Send message'}</button>
+          <p role="status" className={'form-status ' + status}>{status === 'success' ? 'Thanks! Your message was sent.' : status === 'error' ? 'Unable to send your message. Please try again or contact me by email.' : ''}</p>
         </form>
       </div>
-      </div>
     </section>
-  )
-}
-
-export default Contact
+  );
+};
+export default Contact;

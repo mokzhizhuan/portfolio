@@ -4,23 +4,25 @@ import Skills from "./componments/skills/skills.js";
 import Projects from "./componments/Projects/projects.js";
 import Education from "./componments/Education/education.js";
 import Work from "./componments/WorkExperience/workexperience.js";
-import "./style.css";
 import Footer from "./componments/Footer/footer.js";
 import Contact from "./componments/Contact/Contact.js";
+import "./style.css";
 
 function App() {
   return (
     <div className="App">
-      <NavBar/>
-      <Intro/>
-      <Skills/>
-      <Projects/>
-      <Education/>
-      <Work/>
-      <Contact/>
-      <Footer/>
+      <a className="skip-link" href="#intro">Skip to content</a>
+      <NavBar />
+      <main>
+        <Intro />
+        <Work />
+        <Projects />
+        <Skills />
+        <Education />
+        <Contact />
+      </main>
+      <Footer />
     </div>
   );
 }
-
 export default App;
