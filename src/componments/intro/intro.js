@@ -1,56 +1,28 @@
 import React from 'react';
-import './intro.css';
 import bg from '../../assets/148350266_p0_master1200.jpg';
+import resume from '../../assets/MokZhiZhuan(SoftwareDeveloper).pdf';
+import { FaGithub, FaLinkedin, FaDownload } from 'react-icons/fa';
 
-const Intro = () => {
-  return (
-    <section id="intro">
-      <div className="introContent">
-
-        <span className="welcome">
-          Welcome to <br />
-          my Portfolio<br />
-        </span>
-
-        <span className="Hello">
-          Hello&nbsp;,&nbsp;
-        </span>
-
-        <span className="Intro">
-          I am&nbsp;
-          <span className="IntroName">
-            Mok <br />
-            Zhi Zhuan
-          </span>
-
-          <br />
-
-          Software Application Developer
-        </span>
-
-        <p className="intropara">
-          Software Application Developer with experience in automation, Python,
-          web development, backend systems, and computer vision.
-          <br />
-          Skilled in CODESYS, React, FastAPI/Django, Tkinter, MQTT, databases,
-          and system integration.
-        </p>
-
-        <p className="Mainlanguage">
-          Backend & APIs: Python, FastAPI, Django, REST API, MQTT
-          <br />
-          Frontend & Automation: React, Tkinter, CODESYS HMI / WebVisu
-        </p>
-
+const Intro = () => (
+  <section id="intro" className="hero shell" tabIndex={-1}>
+    <div className="hero-copy">
+      <p className="eyebrow">Software application developer · Singapore</p>
+      <h1>Mok Zhi Zhuan<span>.</span></h1>
+      <h2>Building software that connects systems and people.</h2>
+      <p className="hero-summary">I develop Python applications, automation and monitoring systems, backend services, and web interfaces, with experience in computer vision and industrial integration.</p>
+      <div className="hero-tags"><span>Python</span><span>React</span><span>REST APIs</span><span>Industrial automation</span></div>
+      <div className="hero-actions">
+        <a className="button primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a>
+        <a className="button secondary" href={resume} download="MokZhiZhuan_Resume.pdf"><FaDownload aria-hidden="true" /> Download résumé</a>
       </div>
-
-      <img
-        src={bg}
-        alt="Profile"
-        className="bg"
-      />
-    </section>
-  );
-};
-
+      <div className="hero-socials">
+        <a href="https://github.com/mokzhizhuan" target="_blank" rel="noreferrer"><FaGithub aria-hidden="true" /> GitHub</a>
+        <a href="https://www.linkedin.com/in/mok-zhi-zhuan-a490b2163/" target="_blank" rel="noreferrer"><FaLinkedin aria-hidden="true" /> LinkedIn</a>
+      </div>
+    </div>
+    <div className="hero-visual">
+      <img src={bg} alt="Profile artwork" className="profile-art" />
+    </div>
+  </section>
+);
 export default Intro;
