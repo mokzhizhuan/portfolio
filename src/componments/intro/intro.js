@@ -1,5 +1,5 @@
 import React from 'react';
-import bg from '../../assets/148350266_p0_master1200.jpg';
+import bg from '../../assets/Silver.Wolf.1024.4730880.webp';
 import resume from '../../assets/MokZhiZhuan(SoftwareDeveloper).pdf';
 import { FaGithub, FaLinkedin, FaDownload } from 'react-icons/fa';
 
