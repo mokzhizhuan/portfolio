@@ -46,3 +46,20 @@ test('contact form retains the email template field names and required fields', 
     expect(field.required).toBe(true);
   }
 });
+
+test('only showcases current personal engineering projects', () => {
+  const projects = container.querySelector('#projects');
+  expect(projects.querySelectorAll('.project-card')).toHaveLength(2);
+  expect(projects.textContent).toContain('RAG Workspace');
+  expect(projects.textContent).toContain('Cedar Workspace');
+  expect(projects.textContent).toContain('In development and testing');
+  expect(projects.textContent).not.toContain('FPS Game Project');
+  expect(projects.querySelector('a[href*="cedar-workspace"]')).toBeNull();
+});
+
+test('technical skills cover AI engineering and existing professional skills', () => {
+  const skills = container.querySelector('#skills').textContent;
+  for (const item of ['LangGraph', 'Langflow', 'RAGAS', 'LangSmith', 'Langfuse', 'pgvector', 'Celery', 'Redis', 'Keycloak', 'Stripe sandbox', 'Grafana', 'OpenCV', 'Modbus RTU']) {
+    expect(skills).toContain(item);
+  }
+});

@@ -8,9 +8,9 @@ const Intro = () => (
     <div className="hero-copy">
       <p className="eyebrow">Software application developer · Singapore</p>
       <h1>Mok Zhi Zhuan<span>.</span></h1>
-      <h2>Building software that connects systems and people.</h2>
-      <p className="hero-summary">I develop Python applications, automation and monitoring systems, backend services, and web interfaces, with experience in computer vision and industrial integration.</p>
-      <div className="hero-tags"><span>Python</span><span>React</span><span>REST APIs</span><span>Industrial automation</span></div>
+      <h2>Backend-focused software development and AI engineering.</h2>
+      <p className="hero-summary">I develop Python applications, backend services, web interfaces and industrial automation systems. Through personal engineering projects, I build document-grounded AI applications, agent workflows and reliable backend systems.</p>
+      <div className="hero-tags"><span>Python</span><span>React</span><span>REST APIs</span><span>RAG &amp; agentic AI</span></div>
       <div className="hero-actions">
         <a className="button primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a>
         <a className="button secondary" href={resume} download="MokZhiZhuan_Resume.pdf"><FaDownload aria-hidden="true" /> Download résumé</a>

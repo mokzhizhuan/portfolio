@@ -127,3 +127,27 @@ img { max-width: 100%; display: block; }
   .footer-inner { align-items: flex-start; flex-direction: column; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Featured engineering projects and skill families. */
+.featured-projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.featured-project { padding: clamp(22px, 3vw, 32px); }
+.project-card-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.project-card-top .project-icon { margin-bottom: 0; flex: 0 0 46px; }
+.project-status { border: 1px solid var(--border); border-radius: 6px; color: var(--muted); font-size: .76rem; line-height: 1.35; padding: 5px 9px; text-align: center; }
+.featured-project h3 { font-size: clamp(1.55rem, 2.5vw, 1.9rem); letter-spacing: -.025em; margin-bottom: 2px; }
+.featured-project .project-subtitle { color: var(--accent); font-weight: 600; font-size: .95rem; margin-bottom: 18px; }
+.project-highlights { padding-left: 19px; color: var(--muted); margin: 0 0 24px; font-size: .93rem; }
+.project-highlights li + li { margin-top: 7px; }
+.project-highlights li::marker { color: var(--accent); }
+.featured-project .tags { margin-top: 0; }
+.project-source { display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; font-weight: 650; font-size: .9rem; color: var(--accent); align-self: flex-start; }
+.project-source:hover { color: var(--accent-hover); }
+.project-footer { display: flex; justify-content: flex-end; margin-top: 18px; }
+.skill-group-title { display: flex; align-items: center; gap: 10px; }
+.skill-group-title .skill-icon { color: var(--accent); }
+.skill-group .skill-list { gap: 13px; }
+.skill-group .skill-list li { border-top: 1px solid var(--border); padding-top: 12px; }
+@media (max-width: 680px) {
+  .featured-projects { grid-template-columns: 1fr; }
+  .project-footer { justify-content: flex-start; }
+}
