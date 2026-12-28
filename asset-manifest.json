@@ -1,14 +1,17 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.c9ce60be.css",
-    "main.js": "/portfolio/static/js/main.a2cfbdba.js",
-    "static/js/685.3dab3422.chunk.js": "/portfolio/static/js/685.3dab3422.chunk.js",
+    "main.css": "/portfolio/static/css/main.b9034a7b.css",
+    "main.js": "/portfolio/static/js/main.5ad7801d.js",
+    "static/js/488.93745ceb.chunk.js": "/portfolio/static/js/488.93745ceb.chunk.js",
     "static/media/Silver.Wolf.1024.4730880.webp": "/portfolio/static/media/Silver.Wolf.1024.4730880.92a4b6e22eb9aef482fb.webp",
-    "static/media/MokZhiZhuan(SoftwareDeveloper).pdf": "/portfolio/static/media/MokZhiZhuan(SoftwareDeveloper).cf90faf44575e5345006.pdf",
-    "index.html": "/portfolio/index.html"
+    "static/media/MokZhiZhuan(SoftwareDeveloper).pdf": "/portfolio/static/media/MokZhiZhuan(SoftwareDeveloper).97a4895fe37e89210cab.pdf",
+    "index.html": "/portfolio/index.html",
+    "main.b9034a7b.css.map": "/portfolio/static/css/main.b9034a7b.css.map",
+    "main.5ad7801d.js.map": "/portfolio/static/js/main.5ad7801d.js.map",
+    "488.93745ceb.chunk.js.map": "/portfolio/static/js/488.93745ceb.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.c9ce60be.css",
-    "static/js/main.a2cfbdba.js"
+    "static/css/main.b9034a7b.css",
+    "static/js/main.5ad7801d.js"
   ]
 }
