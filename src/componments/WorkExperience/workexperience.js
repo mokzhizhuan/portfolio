@@ -6,10 +6,10 @@ const experience = [
     "title": "Software Application Developer",
     "lines": [
       "Feb 2024 - Present",
-      "Develop automation and monitoring systems using CODESYS, Python, React, FastAPI/Django, and Tkinter.",
-      "Work with PLC communication, REST APIs, MQTT, databases, alarm handling, and historical data systems.",
-      "Develop Python-based GUI and computer vision applications, including multi-camera systems.",
-      "Handle testing, bug tracking, documentation, and project coordination using Jira, Notion, and Git."
+      "Design and integrate RAG pipelines and OpenAI API workflows for internal tools and technical documentation, supporting troubleshooting and knowledge retrieval.",
+      "Build REST APIs and PLC/MQTT data pipelines for alarm handling, real-time monitoring and historical PostgreSQL/SQLite storage.",
+      "Develop multi-camera computer vision applications using Python, YOLO and OpenCV, with FastAPI/Django backends and a React dashboard.",
+      "Lead bug tracking, testing and technical documentation across 20+ software and automation projects using Git, Jira and Notion."
     ]
   },
   {
@@ -17,8 +17,8 @@ const experience = [
     "title": "ServiceNow Consultant",
     "lines": [
       "Aug 2022 - Dec 2023",
-      "Supported ServiceNow development, testing, troubleshooting, incident handling, and system upgrades.",
-      "Worked with automated testing, system configuration, documentation, and Agile development activities."
+      "Supported service request resolution with an Automated Test Framework, and assessed incident reports and change requests with senior developers.",
+      "Trained over 10 system team members on system workflows and supported upgrades to the ServiceNow Utah and Vancouver releases in an Agile team."
     ]
   },
   {
@@ -26,8 +26,8 @@ const experience = [
     "title": "PeopleSoft Consultant",
     "lines": [
       "Jan 2022 - Jul 2022",
-      "Modified and maintained PeopleSoft applications and supported new system features and reports.",
-      "Worked with development, testing, troubleshooting, and system documentation processes."
+      "Modified 10+ PeopleSoft programs to implement new features and improve client report generation.",
+      "Worked across the software development life cycle and contributed to weekly team reviews of development activities."
     ]
   }
 ];

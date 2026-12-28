@@ -1,42 +1,56 @@
 import React from 'react';
-import { FaBrain, FaCloud, FaGithub } from 'react-icons/fa';
+import { FaBrain, FaCloud, FaDumbbell, FaGithub } from 'react-icons/fa';
 
 const projects = [
   {
     name: 'RAG Workspace',
-    subtitle: 'Self-hosted AI engineering platform',
-    status: 'Personal engineering project',
-    description: 'A hands-on research and portfolio platform for building document-grounded AI applications, exploring retrieval quality, agent orchestration and backend reliability.',
+    subtitle: 'Self-Hosted RAG & Agentic AI Research Platform',
+    status: 'Independent project',
+    description: 'A self-hosted platform for document-grounded AI applications, combining hybrid retrieval, agentic workflows and measurable response quality.',
     highlights: [
-      'Document ingestion, chunking and embeddings; hybrid retrieval, reranking and cited answers.',
-      'Multi-framework RAG and agent workflows with persistent state, conditional routing and human approval.',
-      'Asynchronous processing, retry and recovery, access control, evaluation and observability.'
+      'Document ingestion and processing, with hybrid retrieval, vector search, reranking and reciprocal rank fusion.',
+      'LLM integration and LangGraph agentic workflows that produce citation-grounded responses.',
+      'AI evaluation and observability, asynchronous background processing, authentication and data isolation.'
     ],
-    tools: ['Python', 'Django REST', 'React / TypeScript', 'PostgreSQL / pgvector', 'Ollama', 'LangGraph', 'Celery / Redis', 'Docker'],
+    tools: ['Python', 'Django REST Framework', 'React', 'PostgreSQL', 'pgvector', 'Redis', 'Celery', 'Docker', 'LangChain', 'LangGraph', 'LlamaIndex', 'Langflow', 'Ollama', 'Langfuse', 'RAGAS'],
     Icon: FaBrain,
     url: 'https://github.com/mokzhizhuan/rag-agentic-ai-platform'
   },
   {
     name: 'Cedar Workspace',
-    subtitle: 'Cloud-hosted AI SaaS',
-    status: 'In development and testing',
-    description: 'A cloud-hosted edition built on the RAG Workspace foundation, focused on turning AI capabilities into a usable SaaS product and improving deployment and operational skills.',
+    subtitle: 'Cloud-Based AI SaaS Platform',
+    status: 'Ongoing development',
+    description: 'A cloud-hosted AI workspace for knowledge management and document analysis, developed as an independent SaaS product.',
     highlights: [
-      'AI knowledge and document workflows, account management and authentication.',
-      'Subscription and payment integration using the Stripe sandbox.',
-      'VPS deployment, HTTPS, containerized services and operational testing.'
+      'AI-powered knowledge management and document analysis on a cloud-hosted application architecture.',
+      'Authentication, account management and application security; subscription management and billing are in development.',
+      'Containerised deployment with HTTPS and reverse proxy configuration.'
     ],
-    tools: ['Django REST', 'React / TypeScript', 'PostgreSQL / pgvector', 'Keycloak', 'Stripe sandbox', 'Docker Compose', 'Linux / VPS', 'HTTPS'],
+    tools: ['Python', 'Django', 'React', 'PostgreSQL', 'pgvector', 'Redis', 'Celery', 'Keycloak', 'Docker Compose', 'Linux', 'Ubuntu', 'Caddy'],
     Icon: FaCloud
+  },
+  {
+    name: 'PlateStrong',
+    subtitle: 'Fitness & Nutrition Tracking Application',
+    status: 'Web test version',
+    description: 'An independently developed consumer application that brings structured workouts, nutrition tracking and daily activity into one place.',
+    highlights: [
+      'Structured 30-day workout programmes for multiple fitness levels, with equipment and equipment-free options.',
+      'Nutrition and food tracking with barcode scanning, workout logging and daily activity tracking.',
+      'Google authentication, with the product website and web application deployed on Vercel.'
+    ],
+    tools: ['TypeScript', 'React Native', 'Expo', 'Supabase', 'Vercel'],
+    Icon: FaDumbbell,
+    links: [['Product website', 'https://platestrong.vercel.app/'], ['Web application', 'https://platestrong-app.vercel.app/sign-in']]
   }
 ];
 
 export default function Projects() {
   return (
     <section id="projects" className="section shell">
-      <div className="section-heading"><h2>Featured engineering projects</h2><p>Personal projects focused on AI application engineering, backend architecture and cloud product development.</p></div>
+      <div className="section-heading"><h2>Featured engineering projects</h2><p>Independent AI and consumer application projects, developed separately from my professional employment.</p></div>
       <div className="projects-grid featured-projects">
-        {projects.map(({name, subtitle, status, tools, description, highlights, Icon, url}) => (
+        {projects.map(({name, subtitle, status, tools, description, highlights, Icon, url, links}) => (
           <article className="panel project-card featured-project" key={name}>
             <div className="project-card-top"><span className="project-icon"><Icon aria-hidden="true" /></span><span className="project-status">{status}</span></div>
             <h3>{name}</h3>
@@ -45,6 +59,7 @@ export default function Projects() {
             <ul className="project-highlights">{highlights.map(item => <li key={item}>{item}</li>)}</ul>
             <ul className="tags">{tools.map(tool => <li key={tool}>{tool}</li>)}</ul>
             {url && <a className="project-source" href={url} target="_blank" rel="noreferrer"><FaGithub aria-hidden="true" /> View source and architecture <span aria-hidden="true">↗</span></a>}
+            {links && <div className="hero-actions">{links.map(([label, href]) => <a className="button secondary" key={href} href={href} target="_blank" rel="noreferrer">{label} <span aria-hidden="true">↗</span></a>)}</div>}
           </article>
         ))}
       </div>
