@@ -47,19 +47,20 @@ test('contact form retains the email template field names and required fields', 
   }
 });
 
-test('only showcases current personal engineering projects', () => {
+test('showcases the selected independent projects in order', () => {
   const projects = container.querySelector('#projects');
-  expect(projects.querySelectorAll('.project-card')).toHaveLength(2);
-  expect(projects.textContent).toContain('RAG Workspace');
-  expect(projects.textContent).toContain('Cedar Workspace');
-  expect(projects.textContent).toContain('In development and testing');
+  const names = [...projects.querySelectorAll('.project-card h3')].map(heading => heading.textContent);
+  expect(names).toEqual(['RAG Workspace', 'Cedar Workspace', 'PlateStrong']);
+  expect(projects.textContent).toContain('Ongoing development');
+  expect(projects.querySelector('a[href="https://platestrong.vercel.app/"]')).not.toBeNull();
+  expect(projects.querySelector('a[href="https://platestrong-app.vercel.app/sign-in"]')).not.toBeNull();
   expect(projects.textContent).not.toContain('FPS Game Project');
   expect(projects.querySelector('a[href*="cedar-workspace"]')).toBeNull();
 });
 
 test('technical skills cover AI engineering and existing professional skills', () => {
   const skills = container.querySelector('#skills').textContent;
-  for (const item of ['LangGraph', 'Langflow', 'RAGAS', 'LangSmith', 'Langfuse', 'pgvector', 'Celery', 'Redis', 'Keycloak', 'Stripe sandbox', 'Grafana', 'OpenCV', 'Modbus RTU']) {
+  for (const item of ['LangGraph', 'Langflow', 'RAGAS', 'Langfuse', 'Gemini', 'pgvector', 'Celery', 'Redis', 'Keycloak', 'OpenID Connect', 'Vercel', 'OpenCV', 'Modbus RTU']) {
     expect(skills).toContain(item);
   }
 });
